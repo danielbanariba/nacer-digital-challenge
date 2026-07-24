@@ -224,7 +224,6 @@ serverless.
 
 ## Nota sobre el idioma
 
-Esta documentación está en español. El código, los comentarios y los mensajes
-de commit están en inglés de forma deliberada: es la convención predominante en
-bases de código y mantiene los identificadores consistentes con las APIs de los
-frameworks que consumen.
+Esta documentación está en español. El código y sus comentarios están en inglés
+de forma deliberada: es la convención predominante en bases de código y mantiene
+los identificadores consistentes con las APIs de los frameworks que consumen.
