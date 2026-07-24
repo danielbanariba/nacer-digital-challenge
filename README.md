@@ -71,7 +71,10 @@ teniendo un mal día.
 
 ## Arquitectura
 
-![Flujo de una petición y capas hexagonales de la API](docs/architecture.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/architecture-dark.png">
+  <img alt="Flujo de una petición y capas hexagonales de la API" src="docs/architecture.png">
+</picture>
 
 `apps/api` está organizado por capacidad de negocio, no por rol técnico, con
 las dependencias apuntando hacia adentro:
