@@ -32,7 +32,7 @@ code from memory.**
 
 ```bash
 npm install          # once, at the root — workspaces install both apps
-npm run dev          # both apps: api on :3001, web on :3000
+npm run dev          # both apps: api on :3101, web on :3100
 npm run dev:api      # api only
 npm run dev:web      # web only
 npm test             # api unit tests

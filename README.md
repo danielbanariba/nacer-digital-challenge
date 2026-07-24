@@ -109,7 +109,7 @@ What this buys, concretely:
 
 ```bash
 npm install     # workspaces install both apps
-npm run dev     # api on :3001, web on :3000
+npm run dev     # api on :3101, web on :3100
 ```
 
 Copy the env templates if you need to change defaults:

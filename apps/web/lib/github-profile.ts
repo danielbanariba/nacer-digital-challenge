@@ -36,7 +36,7 @@ export class ProfileUnavailableError extends Error {
 }
 
 export const apiBaseUrl = (): string =>
-  process.env.API_BASE_URL ?? 'http://localhost:3001';
+  process.env.API_BASE_URL ?? 'http://localhost:3101';
 
 export const profileUsername = (): string =>
   process.env.GITHUB_USERNAME ?? 'danielbanariba';

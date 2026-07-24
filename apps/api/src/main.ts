@@ -23,7 +23,9 @@ async function bootstrap(): Promise<void> {
   const origins = process.env.CORS_ORIGINS?.split(',').map((o) => o.trim());
   app.enableCors({ origin: origins?.length ? origins : '*' });
 
-  const port = process.env.PORT ?? 3001;
+  // 3101, not 3001: the 3000-3011 range collides with too many other local
+  // services. Vercel overrides PORT in production, so this only affects dev.
+  const port = process.env.PORT ?? 3101;
   await app.listen(port);
 
   Logger.log(`API listening on http://localhost:${port}`, 'Bootstrap');
