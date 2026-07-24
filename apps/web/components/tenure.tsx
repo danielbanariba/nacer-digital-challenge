@@ -35,11 +35,11 @@ export function Tenure({ createdAt }: { createdAt: string }) {
 
   return (
     <section
-      className="rise px-6 py-7 sm:px-8"
+      className="rise px-6 py-7 sm:px-8 xl:px-10 xl:py-9"
       style={{ animationDelay: '120ms' }}
       aria-label="Account tenure"
     >
-      <p className="text-[0.6875rem] uppercase tracking-[0.2em] text-muted">
+      <p className="text-[0.6875rem] uppercase tracking-[0.2em] text-muted xl:text-xs">
         tenure
       </p>
 
@@ -59,7 +59,7 @@ export function Tenure({ createdAt }: { createdAt: string }) {
         </span>
       </div>
 
-      <div className="mt-3 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 text-xs">
+      <div className="mt-3 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 text-xs xl:mt-4 xl:text-sm">
         <span className="text-muted">joined {formatDay(joined)}</span>
         <span className="text-text">
           {elapsed(joined, now)} <span className="text-muted">on GitHub</span>

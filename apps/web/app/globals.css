@@ -29,13 +29,25 @@ body {
   background-color: var(--ink);
   color: var(--text);
   font-family: var(--font-mono), ui-monospace, monospace;
-  /* A faint vertical wash so the panel reads as lit rather than flat. */
-  background-image: radial-gradient(
-    ellipse 80% 50% at 50% -10%,
-    rgba(233, 161, 59, 0.06),
-    transparent 70%
-  );
+  /*
+   * Two washes, not decoration: on a wide display a flat background leaves the
+   * card floating with nothing holding it. The warm one lights the scene from
+   * above, the cool one lifts the area the card sits on so the surrounding
+   * space reads as staged rather than empty.
+   */
+  background-image:
+    radial-gradient(
+      ellipse 70% 45% at 50% 0%,
+      rgba(233, 161, 59, 0.1),
+      transparent 62%
+    ),
+    radial-gradient(
+      ellipse 90% 65% at 50% 48%,
+      rgba(30, 39, 64, 0.55),
+      transparent 68%
+    );
   background-repeat: no-repeat;
+  background-attachment: fixed;
 }
 
 /* The signature: the line draws itself once, left to right. */

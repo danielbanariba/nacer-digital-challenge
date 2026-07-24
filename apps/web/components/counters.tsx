@@ -18,17 +18,17 @@ export function Counters({ counters }: { counters: Counter[] }) {
         <div
           key={label}
           className={[
-            'px-6 py-6 sm:px-4 sm:py-7',
+            'px-6 py-6 sm:px-4 sm:py-7 xl:px-6 xl:py-9',
             // Hairlines between cells only — no box around each number.
             index % 2 === 1 ? 'border-l border-rule' : '',
             index >= 2 ? 'border-t border-rule sm:border-t-0' : '',
             'sm:border-l sm:first:border-l-0',
           ].join(' ')}
         >
-          <p className="font-display text-3xl font-medium tabular-nums text-text">
+          <p className="font-display text-3xl font-medium tabular-nums text-text xl:text-4xl">
             {value.toLocaleString('en-US')}
           </p>
-          <p className="mt-1 text-[0.6875rem] uppercase tracking-[0.16em] text-muted">
+          <p className="mt-1 text-[0.6875rem] uppercase tracking-[0.16em] text-muted xl:mt-1.5 xl:text-xs">
             {label}
           </p>
         </div>
