@@ -5,8 +5,9 @@ renders the result. Built as a technical challenge for **Nacer Digital**.
 
 | | |
 |---|---|
-| **Frontend** | _(deployment URL)_ |
-| **API** | _(deployment URL)_ `/user/danielbanariba` |
+| **Frontend** | https://nacer-digital-web.vercel.app |
+| **API** | https://nacer-digital-api.vercel.app/user/danielbanariba |
+| **Health** | https://nacer-digital-api.vercel.app/health |
 
 ```
 apps/api   NestJS 11 · TypeScript strict · Jest — GET /user/:username
@@ -24,7 +25,7 @@ provider, its token, its rate limits, and the response shape.
 ### `GET /user/:username`
 
 ```bash
-curl https://<api-url>/user/danielbanariba
+curl https://nacer-digital-api.vercel.app/user/danielbanariba
 ```
 
 ```json
